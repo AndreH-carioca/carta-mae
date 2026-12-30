@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Carta Mágica para Mamãe — Nutrição &amp; Vitória</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400;1,600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <!-- Áudio embutido: inicia automaticamente ao clicar em "Abra sua homenagem" -->
+  <audio id="bg-music" preload="auto" loop src="./assets/Leaving Hogwarts.mp3"></audio>
+
+  <div class="bg-castle-layer" aria-hidden="true"></div>
+  <svg class="castle-svg" viewBox="0 0 1200 320" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <path d="M40 310V180L85 130L130 180V310H185V160L225 90L265 160V310H340V195L385 120L430 195V310H520V115L600 22L680 115V310H770V195L815 120L860 195V310H935V160L975 90L1015 160V310H1070V180L1115 130L1160 180V310" stroke="#e7c675" stroke-width="2.2" />
+    <path d="M560 310V215Q600 175 640 215V310" stroke="#fff0bd" stroke-width="1.8" />
+  </svg>
+
+  <canvas id="sparkles-canvas"></canvas>
+  <canvas id="explosion-canvas"></canvas>
+  <div id="lumos-flash" class="lumos-flash"></div>
+
+  <!-- TELA 1: ABERTURA CINEMATOGRÁFICA -->
+  <section id="opening-screen" class="opening-screen">
+    <div class="crest-badge">Coruja Mensageira &bull; Ano Novo &bull; Nutrição</div>
+
+    <div class="envelope-wrap" aria-hidden="true">
+      <div class="envelope-body">
+        <div class="envelope-flap"></div>
+        <div class="wax-seal">N</div>
+      </div>
+    </div>
+
+    <h1 class="opening-quote">
+      &ldquo;É com muita alegria que informamos: a Sra. Claudiomara tem uma vaga garantida por tempo indeterminado nos próximos anos! E, falando nisso, queria deixar umas palavras especiais para você.&rdquo;
+    </h1>
+    <p class="opening-sub">
+      Uma carta selada com luz dourada para celebrar a sua segunda faculdade, a sua força em 2026 e a magia de cuidar de vidas.
+    </p>
+
+    <button id="open-tribute-btn" class="btn-open-tribute" type="button">
+      &#10024; Abra sua carta
+    </button>
+  </section>
+
+  <!-- TELA 2: CARTA DE HOMENAGEM -->
+  <main id="letter-stage" class="letter-stage" aria-live="polite">
+    <article class="parchment-letter">
+      <header class="letter-header">
+        <div class="letter-kicker">Pergaminho de Honra &bull; Ordem da Nutrição</div>
+        <h2 class="letter-title">Para a Minha Maior Feiticeira, Mamãe</h2>
+      </header>
+
+      <div class="letter-body">
+        <p class="lead-drop">
+          Se o mundo trouxa mede grandezas em números, eu meço na coragem silenciosa com que você atravessou 2026. Não foi um ano simples houve noites longas de estudo, cansaço que pesava nos ombros, dúvidas que tentaram soprar como dementadores e dias em que só o seu amor mantinha a chama acesa. Ainda assim, você seguiu firme rumo à conquista da sua segunda faculdade.
+        </p>
+
+        <p>
+          Como no universo de Harry Potter, em que cada poção exige paciência, medida exata e intenção verdadeira, a Nutrição encontrou em você a sua mestra ideal. Você aprendeu a decifrar o que nutre o corpo sem jamais esquecer o que acolhe a alma transformando ciência, empatia e dedicação em um feitiço diário de saúde e esperança.
+        </p>
+
+        <section class="portraits-section" aria-label="Retratos mágicos">
+          <h3 class="portraits-heading">Retratos Mágicos da Nossa Jornada</h3>
+          <div class="portraits-grid">
+            <figure class="magic-frame">
+              <img src="./assets/foto_1.JPEG" alt="Retrato 1 de André e sua mãe" />
+              <figcaption class="magic-caption">Cumplicidade que atravessa qualquer estação.</figcaption>
+            </figure>
+            <figure class="magic-frame">
+              <img src="./assets/foto_2.jpg" alt="Retrato 2 de André e sua mãe" />
+              <figcaption class="magic-caption">Sorrisos que vencem até as noites mais difíceis.</figcaption>
+            </figure>
+            <figure class="magic-frame">
+              <img src="./assets/foto_3.jpg" alt="Retrato 3 de André e sua mãe" />
+              <figcaption class="magic-caption">Esperança, saúde e partilha — o seu legado vivo.</figcaption>
+            </figure>
+          </div>
+        </section>
+
+        <div class="spells-grid">
+          <div class="spell-card">
+            <h3>Expecto Patronum</h3>
+            <p>A memória viva de quem você é protege a nossa família contra qualquer tempestade.</p>
+          </div>
+          <div class="spell-card">
+            <h3>Poção do Equilíbrio</h3>
+            <p>Cada nutriente estudado é um gesto de cuidado que devolve vitalidade a quem precisa.</p>
+          </div>
+          <div class="spell-card">
+            <h3>Lumos Eterno</h3>
+            <p>Seu diploma não encerra um ciclo: acende um farol para o novo ano que chega.E a senhora está chegando lá mãe.</p>
+          </div>
+        </div>
+
+        <p>
+          Eu tenho um orgulho imenso de você, mãe. De ver que você não desistiu de ti, que honrou cada batalha emocional com dignidade e que chega a este novo ano ainda mais forte, sábia e admirável. Que a próxima etapa seja de leveza e repleta de vitórias merecidas, porque a senhora merece.
+        </p>
+      </div>
+
+      <footer class="letter-signature">
+        <div>
+          <div style="font-style: italic; color: var(--ink-soft);">Com todo o meu amor e admiração,</div>
+          <div class="sig-name">Seu filho, Dedé</div>
+        </div>
+        <button id="finale-spell-btn" class="btn-finale" type="button">
+          &#9889; Lançar Lumos Maxima
+        </button>
+      </footer>
+    </article>
+  </main>
+
+  <button id="audio-toggle" class="audio-pill" type="button" aria-label="Controlar música de fundo">
+    <span>&#9835;</span>
+    <span id="audio-label">Música automática</span>
+  </button>
+
+  <script src="./script.js"></script>
+</body>
+</html>
